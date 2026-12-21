@@ -24,6 +24,7 @@
 - 贡献指南: `CONTRIBUTING.md`
 - 行为准则: `CODE_OF_CONDUCT.md`
 - 安全策略: `SECURITY.md`
+- 界面截图与动效: `docs/assets/screenshots/`、`docs/assets/demo.gif`
 - 内置蓝图: `docs/playbooks/rd.md`、`docs/playbooks/pm.md`、`docs/playbooks/qa.md`、`docs/playbooks/ops.md`、`docs/playbooks/general.md`、`docs/playbooks/teaching.md`
 
 ## 安全边界

@@ -15,9 +15,27 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-brightgreen)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code%20of%20conduct-Contributor%20Covenant%202.1-4c1)](CODE_OF_CONDUCT.md)
 
-[快速开始](#快速开始) · [它能做什么](#它能做什么) · [模型平台](#模型平台) · [实测数据](#实测数据) · [参与贡献](#参与贡献) · [文档](#文档) · [llms.txt](llms.txt) · [GitHub](https://github.com/anthonyhann/agent-round-table)
+[快速开始](#快速开始) · [界面预览](#界面预览) · [它能做什么](#它能做什么) · [模型平台](#模型平台) · [实测数据](#实测数据) · [参与贡献](#参与贡献) · [文档](#文档) · [GitHub](https://github.com/anthonyhann/agent-round-table)
 
 </div>
+
+## 界面预览
+
+<p align="center">
+  <img src="docs/assets/screenshots/chat.png" alt="对话主界面：多引擎会话、工具调用与 Markdown 回复" width="900">
+</p>
+
+| Mission 任务台 | 架构蓝图 |
+|---|---|
+| ![Mission 任务台](docs/assets/screenshots/missions.png) | ![架构蓝图](docs/assets/screenshots/playbooks.png) |
+| **模型平台设置** | **岗位专员包** |
+| ![模型平台设置](docs/assets/screenshots/settings-providers.png) | ![岗位专员包](docs/assets/screenshots/settings-packs.png) |
+
+<p align="center">
+  <img src="docs/assets/demo.gif" alt="圆桌派界面动效演示：切换任务台、打开研发蓝图、查看专员包" width="900">
+</p>
+
+<sub>以上截图与动效基于本机演示数据录制，未配置真实 API Key；界面样式可能随主题与版本略有差异。</sub>
 
 ## 文本演示
 
@@ -158,6 +176,7 @@ agent-round-table serve
 
 ## 更新日志
 
+- **2026-12-21** 界面展示：新增对话、任务台、蓝图、模型平台与专员包截图，以及界面动效 GIF。
 - **2026-12-21** 社区健康文件：补充 `CONTRIBUTING.md`、`CODE_OF_CONDUCT.md`、`SECURITY.md`，以及 GitHub Issue / Pull Request 模板与仓库 About 信息；MIT 许可证保持不变。
 - **2026-12-21** v2.0.0：后端由 Python 重写为 Rust（axum + tokio），前端重写为原生 ES Modules SPA；项目与协议更名为 `agent-round-table` / `AGENT_ROUND_TABLE_*`；新增 `gemini` 与 `grok` 两个模型平台预设，共 13 个；补充 9 项 Rust 集成测试、专员包与 6 份内置蓝图。用户因此可以用单个二进制在本机启动完整工作台，并直接配置 Gemini / Grok 的 API Key 使用。
 
