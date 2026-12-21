@@ -12,8 +12,10 @@
 [![Version](https://img.shields.io/badge/version-2.0.0-2563eb)](Cargo.toml)
 [![License](https://img.shields.io/badge/license-MIT-16a34a)](LICENSE)
 [![Model providers](https://img.shields.io/badge/model%20providers-13-8b5cf6)](src/providers/mod.rs)
+[![Contributing](https://img.shields.io/badge/contributions-welcome-brightgreen)](CONTRIBUTING.md)
+[![Code of Conduct](https://img.shields.io/badge/code%20of%20conduct-Contributor%20Covenant%202.1-4c1)](CODE_OF_CONDUCT.md)
 
-[快速开始](#快速开始) · [它能做什么](#它能做什么) · [模型平台](#模型平台) · [实测数据](#实测数据) · [文档](#文档) · [llms.txt](llms.txt) · [GitHub](https://github.com/anthonyhann/agent-round-table)
+[快速开始](#快速开始) · [它能做什么](#它能做什么) · [模型平台](#模型平台) · [实测数据](#实测数据) · [参与贡献](#参与贡献) · [文档](#文档) · [llms.txt](llms.txt) · [GitHub](https://github.com/anthonyhann/agent-round-table)
 
 </div>
 
@@ -129,9 +131,20 @@ agent-round-table serve
 
 ## 关于作者
 
-作者是个人开发者（版权署名见 [LICENSE](LICENSE)）。做这个项目的直接原因是：日常同时使用多个 Agent CLI 和模型平台，对话、角色提示词、任务跟踪与定时检查分散在不同终端里；把它们收敛到一个默认只监听本机、单二进制可运行的工作台，是这里选择全部功能取舍的起点。
+作者是个人开发者（GitHub：[@anthonyhann](https://github.com/anthonyhann)，版权署名见 [LICENSE](LICENSE)）。做这个项目的直接原因是：日常同时使用多个 Agent CLI 和模型平台，对话、角色提示词、任务跟踪与定时检查分散在不同终端里；把它们收敛到一个默认只监听本机、单二进制可运行的工作台，是这里选择全部功能取舍的起点。
 
 下一步：运行 [`./install.sh`](install.sh) 试用；如果遇到问题，保留 `agent-round-table doctor --json` 的输出并在 [仓库 Issue](https://github.com/anthonyhann/agent-round-table/issues) 中反馈，便于快速定位环境差异。
+
+## 参与贡献
+
+欢迎通过 [Issues](https://github.com/anthonyhann/agent-round-table/issues) 反馈问题，也欢迎提交文档修正、Bug 修复、模型平台预设或新蓝图。参与前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 与 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)：
+
+1. Fork 仓库并从 `main` 新建分支，一次 Pull Request 聚焦一个主题。
+2. 提交前运行 `./scripts/check-all.sh`，确保编译、9 项集成测试、前端 JS 语法检查与脱敏门禁全部通过。
+3. 在 Pull Request 中说明改动动机、验证命令与影响范围；涉及界面变化时附截图或验证方式。
+4. 发现安全问题时请勿公开细节，按 [SECURITY.md](SECURITY.md) 私下报告。
+
+本项目以 [MIT](LICENSE) 协议发布，提交贡献即表示同意以相同协议发布你的贡献。维护者为个人开发者，会尽力回复但无法承诺商业 SLA。
 
 ## 文档
 
@@ -139,11 +152,13 @@ agent-round-table serve
 - [模型平台配置指南](docs/PROVIDERS.md)：13 个平台预设、三种配置方式、工具调用与常见问题。
 - [协作工作流指南](docs/WORKFLOWS.md)：主控会话、岗位包与蓝图、低耗定时巡检、技能桥接与人工合入节奏。
 - [命令行使用说明](docs/CLI.md)：服务、诊断、专员包与桥接会话命令。
+- 社区与安全：[贡献指南](CONTRIBUTING.md) · [行为准则](CODE_OF_CONDUCT.md) · [安全策略](SECURITY.md)。
 - 内置蓝图：[研发](docs/playbooks/rd.md) · [产品](docs/playbooks/pm.md) · [测试](docs/playbooks/qa.md) · [运营](docs/playbooks/ops.md) · [通用](docs/playbooks/general.md) · [教学](docs/playbooks/teaching.md)。
 - [llms.txt](llms.txt)：给 AI Agent 的仓库速览与命令索引。
 
 ## 更新日志
 
+- **2026-12-21** 社区健康文件：补充 `CONTRIBUTING.md`、`CODE_OF_CONDUCT.md`、`SECURITY.md`，以及 GitHub Issue / Pull Request 模板与仓库 About 信息；MIT 许可证保持不变。
 - **2026-12-21** v2.0.0：后端由 Python 重写为 Rust（axum + tokio），前端重写为原生 ES Modules SPA；项目与协议更名为 `agent-round-table` / `AGENT_ROUND_TABLE_*`；新增 `gemini` 与 `grok` 两个模型平台预设，共 13 个；补充 9 项 Rust 集成测试、专员包与 6 份内置蓝图。用户因此可以用单个二进制在本机启动完整工作台，并直接配置 Gemini / Grok 的 API Key 使用。
 
 ## 开源与付费
@@ -152,4 +167,4 @@ agent-round-table serve
 
 ## License
 
-[MIT](LICENSE) © 2026 anthony
+[MIT](LICENSE) © 2026 anthony · [贡献指南](CONTRIBUTING.md) · [行为准则](CODE_OF_CONDUCT.md) · [安全策略](SECURITY.md)

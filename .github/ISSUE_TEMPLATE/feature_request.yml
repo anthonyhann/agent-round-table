@@ -1,0 +1,37 @@
+name: 功能建议
+description: 提出新功能、模型平台预设、蓝图或体验改进建议
+title: "feat: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢建议！请尽量描述使用场景与期望结果，而不是只有实现方案。
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景与问题
+      description: 你正在做什么？当前遇到什么不便？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 希望的功能或行为
+      description: 你希望项目如何解决该问题？
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 考虑过的替代方案
+      description: 当前是否有临时办法或可选方案？
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 参考链接、截图或兼容性要求
+    validations:
+      required: false

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全漏洞私下报告
+    url: https://github.com/anthonyhann/agent-round-table/security/advisories/new
+    about: 请勿在公开 Issue 中披露安全漏洞细节，详见 SECURITY.md。
+  - name: 贡献指南
+    url: https://github.com/anthonyhann/agent-round-table/blob/main/CONTRIBUTING.md
+    about: 提交 Issue 或 Pull Request 前请先阅读贡献指南。

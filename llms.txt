@@ -21,6 +21,9 @@
 - 模型平台配置: `docs/PROVIDERS.md`
 - 协作工作流: `docs/WORKFLOWS.md`
 - 命令行: `docs/CLI.md`
+- 贡献指南: `CONTRIBUTING.md`
+- 行为准则: `CODE_OF_CONDUCT.md`
+- 安全策略: `SECURITY.md`
 - 内置蓝图: `docs/playbooks/rd.md`、`docs/playbooks/pm.md`、`docs/playbooks/qa.md`、`docs/playbooks/ops.md`、`docs/playbooks/general.md`、`docs/playbooks/teaching.md`
 
 ## 安全边界
