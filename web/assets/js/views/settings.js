@@ -440,7 +440,7 @@ function renderSystem(body) {
     ['应用', `${brand.zh} · ${brand.name}`],
     ['版本', sys.version || brand.version || ''],
     ['数据目录', state.dataDir || ''],
-    ['实例 ID', (state.brand && state.brand.app) || sys.app || ''],
+    ['实例 ID', state.instanceId || '—'],
     ['运行平台', `${sys.os || ''} / ${sys.arch || ''}`],
     ['进程 PID', String(sys.pid ?? '')],
     ['已运行', upText],

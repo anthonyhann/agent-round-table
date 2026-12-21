@@ -7,6 +7,7 @@ export const state = {
   ready: false,
   brand: null,
   dataDir: '',
+  instanceId: '',
   settings: null,
   models: null,
   sessions: [],
@@ -87,6 +88,7 @@ function upsertSession(session) {
 function applyBootstrap(data) {
   state.brand = data.brand;
   state.dataDir = data.data_dir || '';
+  state.instanceId = data.instance_id || '';
   state.settings = data.settings;
   state.models = data.models;
   state.sessions = data.sessions || [];

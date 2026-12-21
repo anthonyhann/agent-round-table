@@ -137,6 +137,7 @@ agent-round-table serve
 
 - [架构说明](docs/ARCHITECTURE.md)：模块划分、三种驱动、会话排队、前端与安全模型。
 - [模型平台配置指南](docs/PROVIDERS.md)：13 个平台预设、三种配置方式、工具调用与常见问题。
+- [协作工作流指南](docs/WORKFLOWS.md)：主控会话、岗位包与蓝图、低耗定时巡检、技能桥接与人工合入节奏。
 - [命令行使用说明](docs/CLI.md)：服务、诊断、专员包与桥接会话命令。
 - 内置蓝图：[研发](docs/playbooks/rd.md) · [产品](docs/playbooks/pm.md) · [测试](docs/playbooks/qa.md) · [运营](docs/playbooks/ops.md) · [通用](docs/playbooks/general.md) · [教学](docs/playbooks/teaching.md)。
 - [llms.txt](llms.txt)：给 AI Agent 的仓库速览与命令索引。
