@@ -1,6 +1,7 @@
 /target/
 **/*.rs.bk
 .DS_Store
+.idea/
 *.tmp
 *.bak
 .agent-round-table-smoke-*
