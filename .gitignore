@@ -1,0 +1,6 @@
+/target/
+**/*.rs.bk
+.DS_Store
+*.tmp
+*.bak
+.agent-round-table-smoke-*

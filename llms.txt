@@ -1,0 +1,29 @@
+# agent-round-table（圆桌派 · Round Table）
+
+> 本机优先的个人 AI 团队协作工作台。单二进制 Rust 服务 + 浏览器 SPA，统一调度 Claude Code CLI、Codex CLI 与 13 个 OpenAI 兼容模型平台预设。
+
+## 给 AI Agent 的关键事实
+
+- 仓库地址：https://github.com/anthonyhann/agent-round-table
+- 项目名为 `agent-round-table`，CLI 与二进制同名；品牌显示名为「圆桌派 · Round Table」。
+- 数据目录：`~/.agent-round-table`（可用 `--data-dir` 覆盖）。
+- 协议头：`X-Agent-Round-Table-CSRF`、`X-Agent-Round-Table-Bridge`、`X-Agent-Round-Table-Caller-Token`；环境变量前缀 `AGENT_ROUND_TABLE_`。
+- 构建：`cargo build --release --offline`（Rust 2021 edition，无 Python 运行时依赖）。
+- 安装：`./install.sh`（macOS / Linux）或 `.\install.ps1`（Windows PowerShell），默认安装到 `~/.local/bin`。
+- 启动：`agent-round-table serve`，默认监听 `http://127.0.0.1:8779`。
+- 诊断：`agent-round-table doctor --json`；模型平台清单：`agent-round-table providers`；专员包：`agent-round-table pack list`。
+- 测试与门禁：`cargo test --offline`（9 项集成测试）、`./scripts/check-all.sh`（编译 + 测试 + 前端 JS 语法 + 脱敏门禁）。
+
+## 文档索引
+
+- 项目介绍与快速开始: `README.md`（仓库根目录）
+- 架构说明: `docs/ARCHITECTURE.md`
+- 模型平台配置: `docs/PROVIDERS.md`
+- 命令行: `docs/CLI.md`
+- 内置蓝图: `docs/playbooks/rd.md`、`docs/playbooks/pm.md`、`docs/playbooks/qa.md`、`docs/playbooks/ops.md`、`docs/playbooks/general.md`、`docs/playbooks/teaching.md`
+
+## 安全边界
+
+- 默认仅监听 `127.0.0.1`，Host 白名单校验；写操作需 CSRF 令牌；桥接路由 `/api/local/*` 需专用请求头。
+- API Key 仅保存于本机 `~/.agent-round-table/settings.json`，接口返回掩码。
+- API 引擎的内置工具（bash / read_file / write_file / list_dir）受会话工作目录约束。

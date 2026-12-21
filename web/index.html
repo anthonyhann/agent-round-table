@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <title>圆桌派 · Round Table</title>
+  <meta name="description" content="圆桌之上，统筹全局——会自我进化的个人 AI 团队工作台">
+  <meta name="theme-color" content="#0e1116">
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/highlight.min.css">
+  <link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+  <div id="app" class="app">
+    <header id="topbar" class="topbar"></header>
+    <aside id="sidebar" class="sidebar"></aside>
+    <main id="main" class="main"></main>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <noscript>
+    <div class="noscript">圆桌派需要启用 JavaScript 才能运行。</div>
+  </noscript>
+  <script src="assets/vendor/marked.min.js" defer></script>
+  <script src="assets/vendor/purify.min.js" defer></script>
+  <script src="assets/vendor/highlight.min.js" defer></script>
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
